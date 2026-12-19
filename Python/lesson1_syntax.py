@@ -48,3 +48,9 @@ text = "   Hello World   "
 print("Original text:", text)
 text_stripped = text.strip()
 print("Stripped text:", text_stripped)
+
+#double quotes and single quotes in python.
+print("This is a string with double quotes")
+print('This is a string with single quotes')
+print('Albert Einstein once said, "Imagination is more important than knowledge."') #single quotes can be used to enclose a string that contains double quotes
+print("Albert Einstein once said, 'Imagination is more important than knowledge.'") #double
