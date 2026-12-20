@@ -41,4 +41,3 @@ print("Value of PI:", PI)
 MAX_CONNECTIONS = 100
 print("Max Connections:", MAX_CONNECTIONS)
 print("===============================")
-

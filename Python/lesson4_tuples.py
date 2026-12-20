@@ -30,3 +30,5 @@ print("\nModified Dimensions:")
 for dimension in dimensions:
     print(dimension)
 
+# Compared to lists, tuples are simple data structures. 
+# Use them when you want to store a set of values that should not be change throughout the program
