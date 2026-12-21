@@ -95,7 +95,7 @@ my_pet("parrot", age = 2, name = "Charlie")
 
 
 # 8. Passing Different Data Types:
-# You can send any data type as an argument to a function( dtring, number, list, dictionary). The data type will be preserved inside the function
+# You can send any data type as an argument to a function( dtring, number, list, dictionary).
 # a. Sending list as an argument:
 def my_function(fruits):
     for fruit in fruits:
