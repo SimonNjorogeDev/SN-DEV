@@ -53,7 +53,7 @@ for key, value in student_details.items():
 
 # 2. Looping though all the keys in a Dictionary
 students = {"Jane":"Python","Mark":"Javascript","Albert":"C++","Gilbert":"Python"}
-for name in students.keys(): # this for loop tells python to pull all the keys form the dictionary students and assign them one at a time to the variable name
+for name in students: # this for loop tells python to pull all the keys form the dictionary students and assign them one at a time to the variable name
     print(name.title())
 
 # 3. Looping through all values in a Dictioanry
