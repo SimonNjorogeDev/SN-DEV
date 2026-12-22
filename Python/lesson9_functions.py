@@ -97,6 +97,7 @@ my_pet("parrot", age = 2, name = "Charlie")
 # 8. Passing Different Data Types:
 # You can send any data type as an argument to a function( dtring, number, list, dictionary).
 # a. Sending list as an argument:
+# Example function
 def my_function(fruits):
     for fruit in fruits:
         print(fruit)
@@ -104,13 +105,32 @@ def my_function(fruits):
 my_fruits = ["Banana", "Apple","Mango"]
 my_function(my_fruits)
 
+# Another example on Passing lists as arguments in python
+def greet_user(names):
+    """Print a simple greeting to each user in the list"""
+    for name in names:
+        msg = f"Hello {name.title()}"
+        print(msg)
+usernames = ["hannah","tyron","margret"]
+greet_user(usernames)
+
 # b. Sending a dictionary as an argument:
+# An example on passing a dictionary as an argument
 def my_function(user):
     print(f"\nName: {user["name"]}")
     print(f"Age: {user["age"]}")
 
 user1 = {"name": "Esther", "age": 25}
 my_function(user1)
+
+# Another example on  passing a dictionary
+def build_person(first_name, last_name):
+    """Return a dictionary of information about a person"""
+    person = {"first": first_name, "last": last_name}
+    return person
+
+musician = build_person("Vybz", "Kartel")
+print(musician)
 
 
 # 8. Return Values in Functions
