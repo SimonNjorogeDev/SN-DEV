@@ -12,6 +12,16 @@ def my_function(*units):
 
 my_function("Web Application Development","Design and Analysis of Algorithms","Probability and Statistics 2","Software Engineering")
 
+
+# Another example:
+def make_pizza(*toppings):
+    """Summarize the pizza we are about to make"""
+    print("\nMaking pizza using the following toppings:")
+    for topping in toppings:
+        print(f"- {topping}")
+
+make_pizza("mushrooms","green pepper","extra cheese")
+
 # *args allows a function to receive any number of positional arguments
 # inside the function, args becomes atuple containing all passed arguments
 # To access each element in a tuple, we can use their index[].
@@ -61,5 +71,54 @@ def max_function(*numbers):
 print(max_function(3,7,4,9,0,6,10,32,56,87,45,95,34))
 
 
+# Mixing positional and arbtrary arguments
+# Make sure the parameter that accepts aribtrary number of arguments is placed last in function definition.
+def make_pizza(size, *toppings):
+    print(f"\nMaking a {size} pizza with the following toppings:")
+    for topping in toppings:
+        print(f"- {topping}")
+
+make_pizza("small", "pepperoni")
+make_pizza("large","mushroom","green pepper","extra cheese")
 
 # 2. Arbitrary Keyword Arguments - **kwargs
+# **kwargs allows the function to receive any number of key-value pairs
+# This way, the function will receive a dictionary of arguments and can access the items accordingly
+def build_profile(first, last, **user_info):
+    """Build a dictionary containing everything we know about a user"""
+    user_info["first_name"] = first
+    user_info["last_name"] = last
+    return user_info
+
+user_profile = build_profile("albert","einstein",location = "princeton", field = "physics")
+print(user_profile)
+
+
+# Combining *args and **kwargs
+# You can combine both *args and **kwargs in the same function but the order must be (regular parameter, *args, **kwargs)
+def user_info(title, *args, **kwargs):
+    print(f"\nTitle: {title}")
+    print(f"Positional Arguments: {args}")
+    print(f"Keyword Arguments: {kwargs}")
+
+user_info("User Info","Emily","Tobias", age = 25, city = "Ohio")
+
+
+# Unpacking Arguments:
+# a. Unpacking Lists with *
+def unpack_list(a,b,c):
+    """A function for unpacking a list into arguments using * """
+    return a + b + c
+
+numbers = [10,20,30]
+result = unpack_list(*numbers) # same as: unpack_list(10,20,30)
+print(result)
+
+
+# b. Unpacking a Dictionary with **
+def unpack_dict(f_name, l_name):
+    """A function to unpack a dictionary using ** """
+    print(f"\nHello, {f_name} {l_name}.")
+
+person = {"f_name": "Albert", "l_name": "Einstein"}
+unpack_dict(**person) # same as unpack_dict("f_name": "Albert", "l_name": "Einstein")
