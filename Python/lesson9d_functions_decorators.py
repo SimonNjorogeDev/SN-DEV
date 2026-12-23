@@ -64,4 +64,4 @@ def lowercase(func):
 def sayhi():
     return "Hi Developer, nice to have you back"
 
-print(sayhi.__name__)
+print(sayhi.__name__) # Output: sayhi
