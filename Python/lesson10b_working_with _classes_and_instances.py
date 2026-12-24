@@ -74,3 +74,36 @@ my_tesla.describe_battery()
 # Method Overriding: When you define a method in child class with the same name in the parent class
 # Say  class car had a method called fill_gas_tank(). This method is meanignless for an all-electric vehicle, so yo might want to override this method.
 my_tesla.fill_gas_tank() # Python will ingonre the  method fill_gas_tank in Car and run its own version of the fill_gas_tank method
+
+# Composition in Classes: It allows you to break large class into smaller classes that work together
+# Say a student calss collecting address details
+class student:
+    def __init__(self,name, street, city, postal_code):
+        self.name = name
+        self.street = street
+        self.city = city
+        self.postal_code = postal_code
+
+    def format_address(self):
+        return f"{self.street}, {self.city}, {self.postal_code}"
+
+# The address is clearly its own idea, so it can become its own class
+
+class Address:
+    def __init__(self,street, city, postal_code):
+        self.street = street
+        self.city = city
+        self.postal_code = postal_code
+
+    def format(self):
+        return f"{self.street}, {self.city}, {self.postal_code}"
+
+
+class Student:
+    def __init__(self, name, address):
+        self.name = name
+        self.address = address # Student HAS AN Address
+
+home = Address("Mumbi", "Murang'a", 10200)
+student = Student("Amina", home)
+print(student.address.format())
