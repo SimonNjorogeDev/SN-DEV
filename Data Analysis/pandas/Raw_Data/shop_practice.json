@@ -1,0 +1,3482 @@
+[
+  {
+    "customer_id": "C001",
+    "name": "Kevin Kamau",
+    "address": {
+      "city": "Nairobi",
+      "country": "Kenya"
+    },
+    "age": null,
+    "signup_date": "2025-05-21",
+    "orders": [
+      {
+        "order_id": 1014,
+        "date": "2026-10-04",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1028,
+        "date": "2026-02-07",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 5,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1037,
+        "date": "2026-01-23",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1039,
+        "date": "2026-10-15",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 1,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1121,
+        "date": "2026-06-04",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1133,
+        "date": "2026-03-22",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1180,
+        "date": "2026-12-08",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1196,
+        "date": "2026-07-22",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C002",
+    "name": "David Mwangi",
+    "address": {
+      "city": "Nairobi",
+      "country": "Kenya"
+    },
+    "age": 53,
+    "signup_date": "2025-12-13",
+    "orders": [
+      {
+        "order_id": 1087,
+        "date": "2026-12-06",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1091,
+        "date": "2026-08-29",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 1,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1185,
+        "date": "2026-06-01",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1209,
+        "date": "2026-11-02",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1214,
+        "date": "2026-02-26",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1237,
+        "date": "2026-10-13",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1240,
+        "date": "2026-11-21",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C003",
+    "name": "Brian Hassan",
+    "address": {
+      "city": "Nairobi",
+      "country": "Kenya"
+    },
+    "age": 24,
+    "signup_date": "2025-01-16",
+    "orders": [
+      {
+        "order_id": 1024,
+        "date": "2026-11-01",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1141,
+        "date": "2026-11-03",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1165,
+        "date": "2026-07-30",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1175,
+        "date": "2026-01-15",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1189,
+        "date": "2026-11-18",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1201,
+        "date": "2026-01-24",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1205,
+        "date": "2026-05-24",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C004",
+    "name": "David Ochieng",
+    "address": {
+      "city": "Eldoret",
+      "country": "Kenya"
+    },
+    "age": 20,
+    "signup_date": "2025-11-05",
+    "orders": [
+      {
+        "order_id": 1004,
+        "date": "2026-11-20",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 1,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1020,
+        "date": "2026-01-30",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1036,
+        "date": "2026-05-09",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 4,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1186,
+        "date": "2026-12-18",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 4,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1220,
+        "date": "2026-01-16",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1248,
+        "date": "2026-11-03",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1267,
+        "date": "2026-01-20",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1271,
+        "date": "2026-03-19",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": null,
+        "status": "Pending"
+      }
+    ]
+  },
+  {
+    "customer_id": "C005",
+    "name": "Ian Ochieng",
+    "address": {
+      "city": "Eldoret",
+      "country": "Kenya"
+    },
+    "age": 33,
+    "signup_date": "2025-08-03",
+    "orders": [
+      {
+        "order_id": 1005,
+        "date": "2026-06-19",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1022,
+        "date": "2026-04-06",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1029,
+        "date": "2026-02-21",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1050,
+        "date": "2026-05-23",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1098,
+        "date": "2026-04-12",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1181,
+        "date": "2026-03-22",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 3,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1194,
+        "date": "2026-08-28",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 2,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1229,
+        "date": "2026-08-31",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1252,
+        "date": "2026-07-01",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1253,
+        "date": "2026-08-24",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1262,
+        "date": "2026-12-02",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C006",
+    "name": "Halima Wanjiru",
+    "address": {
+      "city": "Nairobi",
+      "country": "Kenya"
+    },
+    "age": 63,
+    "signup_date": "2025-03-23",
+    "orders": [
+      {
+        "order_id": 1064,
+        "date": "2026-03-28",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1142,
+        "date": "2026-01-14",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1256,
+        "date": "2026-07-05",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1272,
+        "date": "2026-06-25",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1295,
+        "date": "2026-05-26",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C007",
+    "name": "George Kiptoo",
+    "address": {
+      "city": "Kisumu",
+      "country": "Kenya"
+    },
+    "age": 32,
+    "signup_date": "2025-03-21",
+    "orders": [
+      {
+        "order_id": 1010,
+        "date": "2026-01-28",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": null,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1033,
+        "date": "2026-12-06",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1043,
+        "date": "2026-05-08",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 5,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1047,
+        "date": "2026-12-26",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 1,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1123,
+        "date": "2026-09-09",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 5,
+        "status": "cancelled"
+      },
+      {
+        "order_id": 1131,
+        "date": "2026-11-09",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1168,
+        "date": "2026-08-14",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1174,
+        "date": "2026-02-20",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1198,
+        "date": "2026-07-10",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1225,
+        "date": "2026-08-09",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1233,
+        "date": "2026-06-30",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C008",
+    "name": "Musa Kiptoo",
+    "address": {
+      "city": "Nairobi",
+      "country": "Kenya"
+    },
+    "age": 43,
+    "signup_date": "2025-02-17",
+    "orders": [
+      {
+        "order_id": 1054,
+        "date": "2026-09-19",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1071,
+        "date": "2026-05-08",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 2,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1139,
+        "date": "2026-08-13",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1246,
+        "date": "2026-08-09",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C009",
+    "name": "Brian Kiptoo",
+    "address": {
+      "city": "Kisumu",
+      "country": "Kenya"
+    },
+    "age": 35,
+    "signup_date": "2025-11-06",
+    "orders": [
+      {
+        "order_id": 1190,
+        "date": "2026-07-06",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1213,
+        "date": "2026-03-16",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 3,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1216,
+        "date": "2026-01-27",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1249,
+        "date": "2026-04-19",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1281,
+        "date": "2026-06-18",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": null,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1293,
+        "date": "2026-11-06",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C010",
+    "name": "Musa Ali",
+    "address": {
+      "city": "Nakuru",
+      "country": "Kenya"
+    },
+    "age": null,
+    "signup_date": "2025-10-02",
+    "orders": [
+      {
+        "order_id": 1018,
+        "date": "2026-09-07",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1040,
+        "date": "2026-12-20",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 1,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1069,
+        "date": "2026-05-05",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 1,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1137,
+        "date": "2026-04-26",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1278,
+        "date": "2026-12-06",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 3,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1284,
+        "date": "2026-03-12",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 3,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1296,
+        "date": "2026-09-20",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 1,
+        "status": "Cancelled"
+      }
+    ]
+  },
+  {
+    "customer_id": "C011",
+    "name": "Otieno Hassan",
+    "address": {
+      "city": "Nairobi",
+      "country": "Kenya"
+    },
+    "age": 37,
+    "signup_date": "2025-10-10",
+    "orders": [
+      {
+        "order_id": 1021,
+        "date": "2026-09-29",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1038,
+        "date": "2026-05-15",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1096,
+        "date": "2026-02-28",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1132,
+        "date": "2026-02-11",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": null,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1147,
+        "date": "2026-02-23",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1243,
+        "date": "2026-03-21",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1255,
+        "date": "2026-06-16",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 4,
+        "status": "Pending"
+      }
+    ]
+  },
+  {
+    "customer_id": "C012",
+    "name": "Njeri Kiptoo",
+    "address": {
+      "city": "Eldoret",
+      "country": "Kenya"
+    },
+    "age": 64,
+    "signup_date": "2025-04-09",
+    "orders": [
+      {
+        "order_id": 1052,
+        "date": "2026-05-14",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1070,
+        "date": "2026-04-23",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1088,
+        "date": "2026-08-25",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1103,
+        "date": "2026-08-11",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1108,
+        "date": "2026-06-16",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1118,
+        "date": "2026-12-20",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1177,
+        "date": "2026-10-17",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1191,
+        "date": "2026-08-01",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 2,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1287,
+        "date": "2026-03-25",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C013",
+    "name": "Brian Ali",
+    "address": {
+      "city": "Mombasa",
+      "country": "Kenya"
+    },
+    "age": 24,
+    "signup_date": "2025-05-29",
+    "orders": [
+      {
+        "order_id": 1008,
+        "date": "2026-07-28",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1048,
+        "date": "2026-04-24",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1056,
+        "date": "2026-10-03",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1066,
+        "date": "2026-04-26",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1093,
+        "date": "2026-05-07",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1120,
+        "date": "2026-02-21",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1151,
+        "date": "2026-01-28",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1164,
+        "date": "2026-06-14",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1261,
+        "date": "2026-05-12",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1270,
+        "date": "2026-10-20",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C014",
+    "name": "Njeri Ochieng",
+    "address": {
+      "city": "Nairobi",
+      "country": "Kenya"
+    },
+    "age": 36,
+    "signup_date": "2025-07-14",
+    "orders": [
+      {
+        "order_id": 1006,
+        "date": "2026-09-06",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1063,
+        "date": "2026-08-15",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 4,
+        "status": "delivered "
+      },
+      {
+        "order_id": 1211,
+        "date": "2026-10-11",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 2,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1283,
+        "date": "2026-04-03",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C015",
+    "name": "Halima Kiptoo",
+    "address": {
+      "city": "Mombasa",
+      "country": "Kenya"
+    },
+    "age": 41,
+    "signup_date": "2025-07-09",
+    "orders": [
+      {
+        "order_id": 1002,
+        "date": "2026-05-07",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1003,
+        "date": "2026-10-11",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": null,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1049,
+        "date": "2026-04-27",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1092,
+        "date": "2026-06-29",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 1,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1179,
+        "date": "2026-03-15",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1187,
+        "date": "2026-05-27",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1251,
+        "date": "2026-09-30",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 5,
+        "status": "Pending"
+      }
+    ]
+  },
+  {
+    "customer_id": "C016",
+    "name": "David Wanjiru",
+    "address": {
+      "city": "NAIROBI ",
+      "country": "Kenya"
+    },
+    "age": 59,
+    "signup_date": "2025-11-08",
+    "orders": [
+      {
+        "order_id": 1011,
+        "date": "2026-02-25",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1111,
+        "date": "2026-02-13",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": null,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1158,
+        "date": "2026-08-30",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C017",
+    "name": "Carol Ochieng",
+    "address": {
+      "city": "Mombasa",
+      "country": "Kenya"
+    },
+    "age": 43,
+    "signup_date": "2025-08-25",
+    "orders": [
+      {
+        "order_id": 1095,
+        "date": "2026-08-27",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1149,
+        "date": "2026-06-11",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 1,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1197,
+        "date": "2026-07-08",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 4,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1228,
+        "date": "2026-06-10",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C018",
+    "name": "Esther Ochieng",
+    "address": {
+      "city": "Kisumu",
+      "country": "Kenya"
+    },
+    "age": 33,
+    "signup_date": "2025-01-29",
+    "orders": [
+      {
+        "order_id": 1075,
+        "date": "2026-05-07",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1090,
+        "date": "2026-07-14",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 3,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1105,
+        "date": "2026-10-31",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 2,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1106,
+        "date": "2026-02-14",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 2,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1116,
+        "date": "2026-08-21",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1143,
+        "date": "2026-01-11",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 1,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1245,
+        "date": "2026-08-01",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C019",
+    "name": "Njeri Ali",
+    "address": {
+      "city": "Kisumu",
+      "country": "Kenya"
+    },
+    "age": null,
+    "signup_date": "2025-07-25",
+    "orders": [
+      {
+        "order_id": 1017,
+        "date": "2026-08-21",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1113,
+        "date": "2026-02-17",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1134,
+        "date": "2026-08-29",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1153,
+        "date": "2026-03-09",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1161,
+        "date": "2026-01-02",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1173,
+        "date": "2026-11-20",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1289,
+        "date": "2026-11-09",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C020",
+    "name": "Brian Ochieng",
+    "address": {
+      "city": "Eldoret",
+      "country": "Kenya"
+    },
+    "age": 32,
+    "signup_date": "2025-06-11",
+    "orders": [
+      {
+        "order_id": 1027,
+        "date": "2026-12-10",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 3,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1058,
+        "date": "2026-03-05",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1082,
+        "date": "2026-06-30",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1127,
+        "date": "2026-10-16",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1138,
+        "date": "2026-03-26",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 5,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1238,
+        "date": "2026-05-20",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1247,
+        "date": "2026-12-08",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1280,
+        "date": "2026-02-13",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C021",
+    "name": "Kevin Mutua",
+    "address": {
+      "city": "Nakuru",
+      "country": "Kenya"
+    },
+    "age": 48,
+    "signup_date": "2025-11-26",
+    "orders": [
+      {
+        "order_id": 1026,
+        "date": "2026-04-15",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1077,
+        "date": "2026-06-21",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": null,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1117,
+        "date": "2026-04-09",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 5,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1199,
+        "date": "2026-10-15",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1264,
+        "date": "2026-11-16",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C022",
+    "name": "Carol Wanjiru",
+    "address": {
+      "city": "Mombasa",
+      "country": "Kenya"
+    },
+    "age": 54,
+    "signup_date": "2025-05-07",
+    "orders": [
+      {
+        "order_id": 1035,
+        "date": "2026-04-18",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1057,
+        "date": "2026-12-07",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 3,
+        "status": "delivered "
+      },
+      {
+        "order_id": 1065,
+        "date": "2026-11-14",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1079,
+        "date": "2026-07-28",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1101,
+        "date": "2026-11-28",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 4,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1109,
+        "date": "2026-05-13",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1163,
+        "date": "2026-06-26",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1170,
+        "date": "2026-05-16",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1212,
+        "date": "2026-04-30",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1258,
+        "date": "2026-06-08",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 3,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1300,
+        "date": "2026-02-20",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C023",
+    "name": "Ian Wanjiru",
+    "address": {
+      "city": "ELDORET ",
+      "country": "Kenya"
+    },
+    "age": 56,
+    "signup_date": "2025-08-08",
+    "orders": [
+      {
+        "order_id": 1030,
+        "date": "2026-03-09",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1146,
+        "date": "2026-08-29",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1184,
+        "date": "2026-10-20",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 3,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1207,
+        "date": "2026-11-27",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1260,
+        "date": "2026-06-28",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C024",
+    "name": "George Kiptoo",
+    "address": {
+      "city": "Mombasa",
+      "country": "Kenya"
+    },
+    "age": 51,
+    "signup_date": "2025-03-12",
+    "orders": [
+      {
+        "order_id": 1001,
+        "date": "2026-11-29",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1042,
+        "date": "2026-06-07",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1206,
+        "date": "2026-05-01",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1230,
+        "date": "2026-02-19",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": null,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1235,
+        "date": "2026-10-12",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 3,
+        "status": "delivered "
+      },
+      {
+        "order_id": 1274,
+        "date": "2026-07-06",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1299,
+        "date": "2026-02-11",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C025",
+    "name": "Halima Kamau",
+    "address": {
+      "city": "Nairobi",
+      "country": "Kenya"
+    },
+    "age": 28,
+    "signup_date": "2025-02-26",
+    "orders": [
+      {
+        "order_id": 1016,
+        "date": "2026-03-26",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1060,
+        "date": "2026-08-04",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1078,
+        "date": "2026-04-29",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1129,
+        "date": "2026-09-25",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1166,
+        "date": "2026-07-15",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 4,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1183,
+        "date": "2026-04-12",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C026",
+    "name": "Kevin Mwangi",
+    "address": {
+      "city": "Nakuru",
+      "country": "Kenya"
+    },
+    "age": 23,
+    "signup_date": "2025-11-02",
+    "orders": [
+      {
+        "order_id": 1023,
+        "date": "2026-05-01",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1059,
+        "date": "2026-06-17",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1085,
+        "date": "2026-12-14",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 4,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1148,
+        "date": "2026-05-28",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 1,
+        "status": " PENDING"
+      },
+      {
+        "order_id": 1195,
+        "date": "2026-12-12",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1227,
+        "date": "2026-08-21",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1257,
+        "date": "2026-10-29",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1279,
+        "date": "2026-12-24",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C027",
+    "name": "George Hassan",
+    "address": {
+      "city": "ELDORET ",
+      "country": "Kenya"
+    },
+    "age": 52,
+    "signup_date": "2025-08-28",
+    "orders": [
+      {
+        "order_id": 1045,
+        "date": "2026-04-01",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1046,
+        "date": "2026-06-20",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1080,
+        "date": "2026-04-16",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 5,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1160,
+        "date": "2026-05-22",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1169,
+        "date": "2026-03-15",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1204,
+        "date": "2026-03-21",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1254,
+        "date": "2026-07-27",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1288,
+        "date": "2026-01-23",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 2,
+        "status": "Cancelled"
+      }
+    ]
+  },
+  {
+    "customer_id": "C028",
+    "name": "Esther Ali",
+    "address": {
+      "city": "Nairobi",
+      "country": "Kenya"
+    },
+    "age": null,
+    "signup_date": "2025-12-16",
+    "orders": [
+      {
+        "order_id": 1009,
+        "date": "2026-07-01",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 4,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1012,
+        "date": "2026-03-13",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1053,
+        "date": "2026-11-02",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1055,
+        "date": "2026-01-23",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 5,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1102,
+        "date": "2026-02-24",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1115,
+        "date": "2026-06-26",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1130,
+        "date": "2026-10-29",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1176,
+        "date": "2026-07-11",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1182,
+        "date": "2026-06-03",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 4,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1226,
+        "date": "2026-04-21",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1232,
+        "date": "2026-12-07",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C029",
+    "name": "Musa Wanjiru",
+    "address": {
+      "city": "Kisumu",
+      "country": "Kenya"
+    },
+    "age": 37,
+    "signup_date": "2025-02-27",
+    "orders": [
+      {
+        "order_id": 1013,
+        "date": "2026-02-08",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1031,
+        "date": "2026-03-22",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1074,
+        "date": "2026-10-08",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1076,
+        "date": "2026-05-21",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1124,
+        "date": "2026-09-03",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 2,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1152,
+        "date": "2026-09-13",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1218,
+        "date": "2026-02-25",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 2,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1244,
+        "date": "2026-05-20",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1265,
+        "date": "2026-08-29",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1273,
+        "date": "2026-08-13",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1291,
+        "date": "2026-10-20",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 3,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1297,
+        "date": "2026-04-24",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C030",
+    "name": "George Mwangi",
+    "address": {
+      "city": "Nakuru",
+      "country": "Kenya"
+    },
+    "age": 65,
+    "signup_date": "2025-01-02",
+    "orders": [
+      {
+        "order_id": 1089,
+        "date": "2026-04-19",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 3,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1135,
+        "date": "2026-05-25",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 2,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1156,
+        "date": "2026-02-28",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1200,
+        "date": "2026-11-22",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1208,
+        "date": "2026-03-04",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1241,
+        "date": "2026-08-03",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": null,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C031",
+    "name": "Otieno Wanjiru",
+    "address": {
+      "city": "Eldoret",
+      "country": "Kenya"
+    },
+    "age": 51,
+    "signup_date": "2025-04-02",
+    "orders": [
+      {
+        "order_id": 1015,
+        "date": "2026-09-06",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 4,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1094,
+        "date": "2026-03-06",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 5,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1104,
+        "date": "2026-10-03",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 4,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1112,
+        "date": "2026-05-04",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 4,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1125,
+        "date": "2026-05-10",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1144,
+        "date": "2026-03-31",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 4,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1193,
+        "date": "2026-05-12",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 3,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1217,
+        "date": "2026-02-02",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 3,
+        "status": "delivered "
+      },
+      {
+        "order_id": 1234,
+        "date": "2026-12-03",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1290,
+        "date": "2026-06-08",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C032",
+    "name": "Otieno Kamau",
+    "address": {
+      "city": "Kisumu",
+      "country": "Kenya"
+    },
+    "age": 51,
+    "signup_date": "2025-11-24",
+    "orders": [
+      {
+        "order_id": 1084,
+        "date": "2026-08-12",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1162,
+        "date": "2026-12-04",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1221,
+        "date": "2026-02-25",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 1,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1250,
+        "date": "2026-01-04",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C033",
+    "name": "Joy Ochieng",
+    "address": {
+      "city": "Mombasa",
+      "country": "Kenya"
+    },
+    "age": 29,
+    "signup_date": "2025-07-11",
+    "orders": [
+      {
+        "order_id": 1140,
+        "date": "2026-05-20",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1150,
+        "date": "2026-07-26",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1157,
+        "date": "2026-05-30",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 4,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1167,
+        "date": "2026-03-06",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 3,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1259,
+        "date": "2026-02-09",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1266,
+        "date": "2026-06-30",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1282,
+        "date": "2026-08-05",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1285,
+        "date": "2026-02-21",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1298,
+        "date": "2026-07-22",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C034",
+    "name": "Ian Ali",
+    "address": {
+      "city": "Eldoret",
+      "country": "Kenya"
+    },
+    "age": 50,
+    "signup_date": "2025-06-15",
+    "orders": [
+      {
+        "order_id": 1032,
+        "date": "2026-12-01",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1072,
+        "date": "2026-12-08",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": null,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1192,
+        "date": "2026-07-07",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 3,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1219,
+        "date": "2026-01-23",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1224,
+        "date": "2026-11-02",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1292,
+        "date": "2026-09-15",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 2,
+        "status": "Pending"
+      }
+    ]
+  },
+  {
+    "customer_id": "C035",
+    "name": "Amina Kamau",
+    "address": {
+      "city": "Kisumu",
+      "country": "Kenya"
+    },
+    "age": 34,
+    "signup_date": "2025-06-07",
+    "orders": [
+      {
+        "order_id": 1051,
+        "date": "2026-07-24",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1086,
+        "date": "2026-11-15",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1100,
+        "date": "2026-06-27",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1171,
+        "date": "2026-06-18",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1172,
+        "date": "2026-09-07",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1202,
+        "date": "2026-05-01",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1203,
+        "date": "2026-12-10",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C036",
+    "name": "Amina Ochieng",
+    "address": {
+      "city": "Eldoret",
+      "country": "Kenya"
+    },
+    "age": 24,
+    "signup_date": "2025-02-10",
+    "orders": [
+      {
+        "order_id": 1034,
+        "date": "2026-02-24",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1041,
+        "date": "2026-10-26",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": null,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1061,
+        "date": "2026-07-27",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1110,
+        "date": "2026-05-22",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 5,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1122,
+        "date": "2026-01-28",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 2,
+        "status": "cancelled"
+      },
+      {
+        "order_id": 1155,
+        "date": "2026-01-08",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 1,
+        "status": "cancelled"
+      },
+      {
+        "order_id": 1231,
+        "date": "2026-10-15",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1236,
+        "date": "2026-08-08",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1269,
+        "date": "2026-10-25",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 4,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1276,
+        "date": "2026-02-18",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1294,
+        "date": "2026-07-10",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 5,
+        "status": "Pending"
+      }
+    ]
+  },
+  {
+    "customer_id": "C037",
+    "name": "Lydia Mutua",
+    "address": {
+      "city": "NAIROBI ",
+      "country": "Kenya"
+    },
+    "age": 27,
+    "signup_date": "2025-09-30",
+    "orders": [
+      {
+        "order_id": 1007,
+        "date": "2026-10-20",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 2,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1025,
+        "date": "2026-10-26",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 3,
+        "status": "cancelled"
+      },
+      {
+        "order_id": 1068,
+        "date": "2026-11-19",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1081,
+        "date": "2026-01-11",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1097,
+        "date": "2026-06-09",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 4,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1126,
+        "date": "2026-02-07",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1210,
+        "date": "2026-03-06",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 1,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1239,
+        "date": "2026-03-15",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1242,
+        "date": "2026-06-16",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": null,
+        "status": "Pending"
+      }
+    ]
+  },
+  {
+    "customer_id": "C038",
+    "name": "Carol Mutua",
+    "address": {
+      "city": "Eldoret",
+      "country": "Kenya"
+    },
+    "age": 35,
+    "signup_date": "2025-03-26",
+    "orders": [
+      {
+        "order_id": 1019,
+        "date": "2026-01-30",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1062,
+        "date": "2026-08-09",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1114,
+        "date": "2026-06-06",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1119,
+        "date": "2026-05-22",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1136,
+        "date": "2026-11-17",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1145,
+        "date": "2026-04-03",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 4,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1215,
+        "date": "2026-05-02",
+        "item": {
+          "product": "Lamp",
+          "unit_price": 2200
+        },
+        "quantity": 1,
+        "status": "cancelled"
+      },
+      {
+        "order_id": 1223,
+        "date": "2026-11-16",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1263,
+        "date": "2026-10-16",
+        "item": {
+          "product": "Pen Pack",
+          "unit_price": 250
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C039",
+    "name": "Ian Hassan",
+    "address": {
+      "city": "Mombasa",
+      "country": "Kenya"
+    },
+    "age": 65,
+    "signup_date": "2025-10-04",
+    "orders": [
+      {
+        "order_id": 1083,
+        "date": "2026-10-07",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1099,
+        "date": "2026-06-04",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 5,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1128,
+        "date": "2026-08-02",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1154,
+        "date": "2026-11-19",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1159,
+        "date": "2026-04-08",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 2,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1222,
+        "date": "2026-06-14",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 1,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1275,
+        "date": "2026-06-23",
+        "item": {
+          "product": "Laptop",
+          "unit_price": 65000
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1277,
+        "date": "2026-12-03",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      }
+    ]
+  },
+  {
+    "customer_id": "C040",
+    "name": "Lydia Ochieng",
+    "address": {
+      "city": "KISUMU ",
+      "country": "Kenya"
+    },
+    "age": 61,
+    "signup_date": "2025-07-24",
+    "orders": [
+      {
+        "order_id": 1044,
+        "date": "2026-07-28",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 2,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1067,
+        "date": "2026-09-01",
+        "item": {
+          "product": "Phone",
+          "unit_price": 22000
+        },
+        "quantity": 4,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1073,
+        "date": "2026-08-15",
+        "item": {
+          "product": "Backpack",
+          "unit_price": 2800
+        },
+        "quantity": 4,
+        "status": "Pending"
+      },
+      {
+        "order_id": 1107,
+        "date": "2026-10-19",
+        "item": {
+          "product": "Notebook",
+          "unit_price": 150
+        },
+        "quantity": 3,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1178,
+        "date": "2026-07-15",
+        "item": {
+          "product": "Desk",
+          "unit_price": 12000
+        },
+        "quantity": 4,
+        "status": "Cancelled"
+      },
+      {
+        "order_id": 1188,
+        "date": "2026-04-08",
+        "item": {
+          "product": "Chair",
+          "unit_price": 7500
+        },
+        "quantity": 2,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1268,
+        "date": "2026-02-16",
+        "item": {
+          "product": "Water Bottle",
+          "unit_price": 900
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      },
+      {
+        "order_id": 1286,
+        "date": "2026-06-22",
+        "item": {
+          "product": "Headphones",
+          "unit_price": 3500
+        },
+        "quantity": 5,
+        "status": "Delivered"
+      }
+    ]
+  }
+]
